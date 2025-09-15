@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Registration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --primary-color: #0d6efd;
+      --secondary-color: #6c757d;
+      --background-color: #f8f9fa;
+      --card-bg: #ffffff;
+      --input-bg: #f1f1f1;
+      --input-border: #ced4da;
+      --text-color: #212529;
+      --border-radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--background-color);
+      color: var(--text-color);
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background-color: var(--card-bg);
+      padding: 30px 40px;
+      border-radius: var(--border-radius);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--primary-color);
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      background-color: var(--input-bg);
+      border: 1px solid var(--input-border);
+      border-radius: var(--border-radius);
+      font-size: 15px;
+      transition: border 0.2s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--primary-color);
+      outline: none;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: var(--primary-color);
+      border: none;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: var(--border-radius);
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .submit-btn:hover {
+      background-color: #0b5ed7;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 25px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Employee Registration Form</h2>
+    <form action="submit_employee.php" method="POST">
+      
+      <div class="form-group">
+        <label for="empName">Full Name</label>
+        <input type="text" id="empName" name="department" required>
+      </div>
+
+      <div class="form-group">
+        <label for="empEmail">Email</label>
+        <input type="email" id="empEmail" name="Email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="empPhone">Phone Number</label>
+        <input type="tel" id="empPhone" name="Phone" required pattern="[0-9]{10}" placeholder="e.g. 9876543210">
+      </div>
+
+      <div class="form-group">
+        <label for="empGender">Gender</label>
+        <select id="empGender" name="empGender" required>
+          <option value="">-- Select Gender --</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="empDept">Department</label>
+        <input type="text" id="empDept" name="empDept" required>
+      </div>
+
+      <div class="form-group">
+        <label for="empAddress">Address</label>
+        <textarea id="empAddress" name="empAddress" rows="3" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="empJoinDate">Date of Joining</label>
+        <input type="date" id="empJoinDate" name="empJoinDate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="empID">Employee ID</label>
+        <input type="text" id="empID" name="empID" required>
+      </div>
+
+      <button type="submit" class="submit-btn">Register</button>
+
+    </form>
+  </div>
+
+</body>
+</html>
+</head>
+<body>
+    
+</body>
+</html>

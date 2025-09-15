@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient( to bottom left,rgb(232, 10, 173),rgb(71, 142, 243));
+            height: 100vh;
+        }
+        
+        form{
+            width: 300px;
+            height: 500px;
+             /* border:1px solid  ; */
+            margin: auto;
+            /* text-align: center; */
+            background-color: aliceblue;
+            border-radius: 10px;
+            padding:30px;
+            margin-top: 100px;
+            box-shadow: 0px 0px 50px rgb(232, 10, 173);
+        }
+        h1{
+            width: 50%;
+            margin: auto;
+            margin-bottom: 30px;
+            text-shadow: 20px 10px 50px;
+        }
+        input,textarea:focus{
+            outline: none;
+        }
+
+input{
+    margin-top:10px ;
+    margin-bottom: 20px;
+    border: none;
+    border-bottom: 1px solid;
+    width: 300px;
+
+}
+select{
+    width: 300px;
+    border: none;
+    border-bottom: 1px solid;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+textarea{
+    width: 300px;
+    border: none;
+    border-bottom: 1px solid;
+}
+button{
+    padding: 10px;
+    width: 300px;
+    /* margin: 10px 100px; */
+    /* margin-left: 50px; */
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 20px;
+     background: linear-gradient( to bottom left,rgb(232, 10, 173),rgb(71, 142, 243));
+     border: none;
+   
+}
+button:hover{
+         background: linear-gradient( to bottom right,rgb(243, 9, 181),rgb(71, 142, 243));
+
+
+}
+  div{
+        text-align: center;
+     }
+    </style>
+    
+</head>
+<body>
+    
+    <form>
+        <h1>
+           Say Hello!
+        </h1>
+        <label for="fname">firstName</label><br>
+        <input type="text" placeholder="enter your name"><br>
+        <labe>Email</labe><br>
+        <input type="text" placeholder="enter your Email"><br>
+        <label>needed services</label><br>
+        <select>
+            <option disabled selected>choose</option>
+            <option>two</option>
+             <option>three</option>
+              <option>four</option>
+               <option>five</option>
+        </select><br>
+        
+        <label>budget</label><br>
+        <select>
+        <option disabled selected>select budget</option>
+            <option>two lack</option>
+             <option>three lack</option>
+              <option>four lack</option>
+               <option>five lack</option>
+        </select><br>
+        <label>message</label><br>
+        <textarea cols="3" rows="2">
+            
+        </textarea><br>
+        <div>
+             <button>submit</button>
+
+        </div>
+       
+    </form>
+
+    
+    
+</body>
+</html>

@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+             <link rel="stylesheet" href="{% static 'css/zindex.css' %}">
+                      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <img src="{% static 'images/dora.png' %}" class="img1" alt="not working">
+        <img src="{% static 'images/R.png' %}" class="img2" alt="not working">
+
+    <div class="div1">
+        <h1>NEW ACCOUNT?</h1>
+         <div class="div2"><i class="fa-regular fa-user" ></i> <input type="text" placeholder=" Username"></div>
+        <div class="div3"><i class="fa-solid fa-phone"></i><input type="text" placeholder=" Phone Number"></div>
+        <div class="div4"><i class="fa-regular fa-envelope"></i></i><input type="text" placeholder="Mail"></div>
+        <div class="div5"><i class="fa-solid fa-lock"></i><input type="text" placeholder="Password"></div>
+        <div class="div6"><i class="fa-solid fa-lock"></i><input type="text" placeholder="Confirm Password"></div>
+        <button>REGISTER</button>
+
+
+
+    </div>
+    
+</body>
+</html>

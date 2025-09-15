@@ -1,0 +1,98 @@
+body{
+    background-image: url(car.jpg) ;
+    height: 100vh;
+    background-size: cover;
+
+    
+}
+.div1{
+    height: 400px;
+    width: 365px;
+    border: 1px solid white;
+     margin-left:35%;
+    margin-top:150px;
+    border-radius: 20px;
+    backdrop-filter:blur(2px);
+    position: relative;
+}
+.div2{
+    position: absolute;
+    top: 120px;
+    left: 40px;
+    border:1px solid white;
+    width: 270px;
+    padding: 10px;
+    border-radius: 20px;
+    
+}
+input{
+    border: none;
+    background: none;
+    text-decoration: none;
+    outline: none;
+}
+i{
+    position: absolute;
+    right: 20px;
+    bottom: 10px;
+    color: aliceblue;
+}
+.div3{
+     position: absolute;
+    top: 180px;
+    left: 40px;
+    border:1px solid white;
+    width: 270px;
+    padding: 10px;
+    border-radius: 20px;
+}
+label{
+    color: aliceblue;
+    position: absolute;
+    top: 250px;
+    left: 60px;
+}
+.check{
+      position: absolute;
+    top: 250px;
+    left: 40px;
+    border:1px solid white;
+}
+button{
+    position: absolute;
+    top: 320px;
+    left:30px ;
+    width: 320px;
+    height: 35px;
+    border-radius: 20px;
+    color: rgb(12, 12, 12);
+ background: linear-gradient( to bottom left,rgb(252, 251, 252),rgb(253, 254, 254));
+     border: none;
+}   
+.aa1{
+    position: absolute;
+    top: 250px;
+    left: 200px;
+    color: aliceblue;
+}  
+h1{
+    color: aliceblue;
+    position: absolute;
+    top: 10px;
+    left: 130px;
+    font-weight: 100px;
+    font-style: normal;
+}
+.aa2{
+    position: absolute;
+    top: 370px;
+    left: 70px;
+    color: aliceblue;
+}
+.aa3{
+     position: absolute;
+    top: 370px;
+    left: 210px;
+    color: aliceblue;
+    text-decoration: none;
+}

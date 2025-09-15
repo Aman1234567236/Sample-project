@@ -1,0 +1,117 @@
+body{
+        background: linear-gradient(rgb(32, 97, 218), rgb(224, 18, 235));
+        height: 100vh;
+        
+}
+.div1{
+     height: 600px;
+    width: 400px;
+    border-radius: 10px;
+    border:0px solid;
+    background-color: aliceblue;
+    margin-left:35%;
+    margin-top:50px;
+    position: relative;
+}
+.hh{
+    position: absolute;
+    left: 150px;
+    top: 30px;
+    font-weight:10px ;
+}
+.l1{
+    position: absolute;
+    top:130px ;
+    left: 40px;
+}
+.div2{
+    position: absolute;
+    top: 160px;
+    left: 40px;
+    border-bottom: 1px solid;
+    width: 310px;
+}
+.div3{
+    position: absolute;
+    top: 230px;
+    left: 40px;
+    border-bottom: 1px solid;
+    width: 310px;
+}
+.l2{
+    position: absolute;
+    top: 200px;
+    left: 40px;
+}
+input{
+    border: none;
+}
+.aa1{
+    position: absolute;
+    top: 260px;
+    left: 230px;
+    color: rgba(12, 12, 12, 0.422);
+    text-decoration: none;
+}
+button{
+    position: absolute;
+    top: 320px;
+    left:30px ;
+    width: 320px;
+    height: 35px;
+    border-radius: 20px;
+    color: aliceblue;
+ background: linear-gradient( to bottom left,rgb(232, 10, 173),rgb(71, 142, 243));
+     border: none;
+}
+.aa2{
+    position: absolute;
+    top: 400px;
+    left: 140px;
+    color: rgba(12, 12, 12, 0.429);
+    text-decoration: none;
+}
+.aa3{
+    position: absolute;
+    top: 520px;
+    left: 140px;
+    color: rgba(12, 12, 12, 0.571);
+    text-decoration: none;
+}
+.aa4{
+    position: absolute;
+    top: 550px;
+    left: 165px;
+    color: rgba(12, 12, 12, 0.529);
+    text-decoration: none;
+    font-size: small;
+}
+.aa5{
+    position: absolute;
+    top: 450px;
+    left: 130px;
+     background-color: rgb(7, 146, 227);
+    padding: 10px;
+    border-radius: 60%;
+    color: aliceblue;
+}
+.aa6{
+    position: absolute;
+    top: 450px;
+    left: 190px;
+    color: aliceblue;
+    background-color: rgb(7, 146, 227);
+    padding: 10px;
+    border-radius: 60%;
+}
+.aa7{
+    position: absolute;
+    top: 450px;
+    left: 250px;
+    color: white;
+    background-color: red;
+    /* font-size: large; */
+    padding: 10px;
+    
+    border-radius: 60%;
+}
